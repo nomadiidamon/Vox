@@ -1,0 +1,128 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Vox">
+      <UniqueIdentifier>{822F880B-EE38-887C-77B4-9E7CE3BC937C}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Vox\Nouns">
+      <UniqueIdentifier>{4414270D-B07E-DB83-F9BC-8C296566B9D8}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="src\Vox.h" />
+    <ClInclude Include="src\Vox\AblativeCase.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\AccusativeCase.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\Application.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\Case.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\Core.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\DativeCase.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\Declension.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\EntryPoint.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\Gender.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\GenitiveCase.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\IuvoLatin.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\Log.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\Macrons.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\NominativeCase.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\Noun.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\NounDictionary.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\Number.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\Parser.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\Vox\VocativeCase.h">
+      <Filter>Vox</Filter>
+    </ClInclude>
+    <ClInclude Include="src\vxpch.h" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\Vox\AblativeCase.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\AccusativeCase.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\Application.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\Case.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\DativeCase.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\Declension.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\Gender.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\GenitiveCase.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\IuvoLatin.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\Log.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\NominativeCase.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\Noun.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\NounDictionary.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\Number.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\Parser.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\Vox\VocativeCase.cpp">
+      <Filter>Vox</Filter>
+    </ClCompile>
+    <ClCompile Include="src\vxpch.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="src\Vox\Nouns\noun.txt">
+      <Filter>Vox\Nouns</Filter>
+    </None>
+  </ItemGroup>
+</Project>
